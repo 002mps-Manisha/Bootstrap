@@ -1,0 +1,21 @@
+.image{
+    text-align: center;
+   
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    margin-left:300px;
+    
+}
+.cards1{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+    margin-left:300px;
+    
+}
+.footer{
+    text-align: center;
+}
